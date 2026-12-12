@@ -1,0 +1,48 @@
+{
+  "model_name": "Random Forest Classifier",
+  "model_type": "random_forest",
+  "sample_count": 120,
+  "train_samples": 90,
+  "test_samples": 30,
+  "dataset_type": "heuristic_demo",
+  "label_source": "heuristic_empirical_label",
+  "is_heuristic_evaluation": true,
+  "disclaimer": "Metrics are evaluated on a held-out test split of a synthetic/heuristic software engineering benchmark dataset for demonstration and educational purposes. They do not claim generalization to arbitrary external production codebases.",
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        19,
+        0
+      ],
+      [
+        0,
+        11
+      ]
+    ]
+  },
+  "feature_importances": {
+    "loc": 0.0661,
+    "lloc": 0.0679,
+    "cyclomatic_complexity": 0.17,
+    "max_nesting_depth": 0.1525,
+    "function_count": 0.0,
+    "class_count": 0.0013,
+    "avg_function_size": 0.0,
+    "max_function_size": 0.1637,
+    "import_count": 0.0366,
+    "dependency_count": 0.0388,
+    "efferent_coupling": 0.0252,
+    "afferent_coupling": 0.0,
+    "loop_count": 0.0112,
+    "conditional_count": 0.0813,
+    "exception_count": 0.0004,
+    "io_call_count": 0.0013,
+    "db_in_loop_count": 0.0,
+    "code_smell_count": 0.1836
+  }
+}
