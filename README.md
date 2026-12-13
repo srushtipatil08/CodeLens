@@ -300,3 +300,54 @@ Output includes held-out test metrics (Accuracy, Precision, Recall, F1, ROC-AUC,
 ## 📜 Academic Disclaimer
 
 CodeLens provides static analysis, predictive risk assessment, and heuristic engineering guidance. Results should be reviewed by qualified developers and are not guarantees of future software failure. User code is analyzed statically and is never executed.
+
+
+---
+
+## 🚀 Installation & Setup
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/srushtipatil08/CodeLens.git
+cd CodeLens
+```
+
+### 2. Backend Setup
+```bash
+cd backend
+python -m venv .venv
+```
+
+Activate the environment:
+
+**Windows:**
+```powershell
+.venv\Scripts\activate
+```
+
+Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+Start the backend:
+```bash
+uvicorn app.main:app --reload
+```
+
+### 3. Frontend Setup
+
+Open a new terminal:
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+### 4. Access the Application
+
+Open the frontend URL displayed in your terminal.
+
+Backend API documentation:
+`http://127.0.0.1:8000/docs`
+
